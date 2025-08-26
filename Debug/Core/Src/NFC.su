@@ -1,0 +1,2 @@
+../Core/Src/NFC.cpp:17:6:void NFC_Init(PN532*)	24	static
+../Core/Src/NFC.cpp:29:6:void NFC_ReadCard(PN532*)	40	static

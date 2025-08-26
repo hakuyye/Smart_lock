@@ -1,0 +1,4 @@
+../Core/Src/PN532_I2C.cpp:10:8:int8_t PN532_I2C::writeCommand(const uint8_t*, uint8_t, const uint8_t*, uint8_t)	5
+../Core/Src/PN532_I2C.cpp:61:9:int16_t PN532_I2C::getResponseLength(uint8_t*, uint8_t, uint16_t)	10
+../Core/Src/PN532_I2C.cpp:100:9:int16_t PN532_I2C::readResponse(uint8_t*, uint8_t, uint16_t)	16
+../Core/Src/PN532_I2C.cpp:169:8:int8_t PN532_I2C::readAckFrame()	6

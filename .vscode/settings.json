@@ -1,0 +1,27 @@
+{
+    "files.associations": {
+        "nfc_i2c.h": "c",
+        "i2c.h": "c",
+        "nfc.h": "c",
+        "main.h": "c",
+        "gpio.h": "c",
+        "stm32f1xx_hal.h": "c",
+        "stm32f1xx_it.h": "c",
+        "usart.h": "c",
+        "dma.h": "c",
+        "pn532_i2c.h": "c",
+        "pn532interface.h": "c",
+        "pn532_debug.h": "c",
+        "pn532.h": "c",
+        "temperature.h": "c",
+        "my_pn532.h": "c",
+        "spi.h": "c",
+        "flash.h": "c",
+        "stm32f1xx.h": "c",
+        "oled.h": "c",
+        "oled_font.h": "c",
+        "tim.h": "c",
+        "stm32f1xx_hal_gpio_ex.h": "c",
+        "stm32f1xx_hal_def.h": "c"
+    }
+}

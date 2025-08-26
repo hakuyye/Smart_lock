@@ -1,0 +1,41 @@
+../Core/Src/PN532.cpp:17:12:PN532* create_class()	1
+../Core/Src/PN532.cpp:22:14:uint32_t GetFirmwareVersion(PN532*)	1
+../Core/Src/PN532.cpp:25:10:bool samConfig(PN532*)	1
+../Core/Src/PN532.cpp:28:10:bool ReadPassiveTargetID(PN532*, uint8_t, uint8_t*, uint8_t*, uint16_t)	1
+../Core/Src/PN532.cpp:31:10:void printHex(PN532*, const uint8_t*, uint32_t)	1
+../Core/Src/PN532.cpp:40:1:PN532::PN532(PN532_I2C&)	1
+../Core/Src/PN532.cpp:64:6:static void PN532::PrintHex(const uint8_t*, uint32_t)	2
+../Core/Src/PN532.cpp:95:6:static void PN532::PrintHexChar(const uint8_t*, uint32_t)	5
+../Core/Src/PN532.cpp:140:10:uint32_t PN532::getFirmwareVersion()	3
+../Core/Src/PN532.cpp:177:10:uint32_t PN532::readRegister(uint16_t)	3
+../Core/Src/PN532.cpp:210:10:uint32_t PN532::writeRegister(uint16_t, uint8_t)	3
+../Core/Src/PN532.cpp:254:6:bool PN532::writeGPIO(uint8_t)	2
+../Core/Src/PN532.cpp:289:9:uint8_t PN532::readGPIO()	2
+../Core/Src/PN532.cpp:322:6:bool PN532::SAMConfig()	2
+../Core/Src/PN532.cpp:347:6:bool PN532::setPassiveActivationRetries(uint8_t)	2
+../Core/Src/PN532.cpp:378:6:bool PN532::setRFField(uint8_t, uint8_t)	2
+../Core/Src/PN532.cpp:406:6:bool PN532::readPassiveTargetID(uint8_t, uint8_t*, uint8_t*, uint16_t)	5
+../Core/Src/PN532.cpp:464:6:bool PN532::mifareclassic_IsFirstBlock(uint32_t)	2
+../Core/Src/PN532.cpp:478:6:bool PN532::mifareclassic_IsTrailerBlock(uint32_t)	2
+../Core/Src/PN532.cpp:506:9:uint8_t PN532::mifareclassic_AuthenticateBlock(uint8_t*, uint8_t, uint32_t, uint8_t, uint8_t*)	5
+../Core/Src/PN532.cpp:555:9:uint8_t PN532::mifareclassic_ReadDataBlock(uint8_t, uint8_t*)	3
+../Core/Src/PN532.cpp:598:9:uint8_t PN532::mifareclassic_WriteDataBlock(uint8_t, uint8_t*)	2
+../Core/Src/PN532.cpp:623:9:uint8_t PN532::mifareclassic_FormatNDEF()	4
+../Core/Src/PN532.cpp:663:9:uint8_t PN532::mifareclassic_WriteNDEFURI(uint8_t, uint8_t, const char*)	14
+../Core/Src/PN532.cpp:735:9:uint8_t PN532::mifareultralight_ReadPage(uint8_t, uint8_t*)	4
+../Core/Src/PN532.cpp:783:9:uint8_t PN532::mifareultralight_WritePage(uint8_t, uint8_t*)	2
+../Core/Src/PN532.cpp:811:6:bool PN532::inDataExchange(uint8_t*, uint8_t, uint8_t*, uint8_t*)	6
+../Core/Src/PN532.cpp:853:6:bool PN532::inListPassiveTarget()	4
+../Core/Src/PN532.cpp:879:8:int8_t PN532::tgInitAsTarget(const uint8_t*, uint8_t, uint16_t)	4
+../Core/Src/PN532.cpp:899:8:int8_t PN532::tgInitAsTarget(uint16_t)	1
+../Core/Src/PN532.cpp:919:9:int16_t PN532::tgGetData(uint8_t*, uint8_t)	5
+../Core/Src/PN532.cpp:947:6:bool PN532::tgSetData(const uint8_t*, uint8_t, const uint8_t*, uint8_t)	9
+../Core/Src/PN532.cpp:981:9:int16_t PN532::inRelease(uint8_t)	2
+../Core/Src/PN532.cpp:1014:8:int8_t PN532::felica_Polling(uint16_t, uint8_t, uint8_t*, uint8_t*, uint16_t*, uint16_t)	9
+../Core/Src/PN532.cpp:1086:8:int8_t PN532::felica_SendCommand(const uint8_t*, uint8_t, uint8_t*, uint8_t*)	6
+../Core/Src/PN532.cpp:1141:8:int8_t PN532::felica_RequestService(uint8_t, uint16_t*, uint16_t*)	7
+../Core/Src/PN532.cpp:1191:8:int8_t PN532::felica_RequestResponse(uint8_t*)	3
+../Core/Src/PN532.cpp:1227:8:int8_t PN532::felica_ReadWithoutEncryption(uint8_t, const uint16_t*, uint8_t, const uint16_t*, uint8_t (*)[16])	12
+../Core/Src/PN532.cpp:1302:8:int8_t PN532::felica_WriteWithoutEncryption(uint8_t, const uint16_t*, uint8_t, const uint16_t*, uint8_t (*)[16])	12
+../Core/Src/PN532.cpp:1371:8:int8_t PN532::felica_RequestSystemCode(uint8_t*, uint16_t*)	4
+../Core/Src/PN532.cpp:1407:8:int8_t PN532::felica_Release()	4

@@ -1,0 +1,3 @@
+../Core/Src/NFC_I2C.c:11:6:write	16	static
+../Core/Src/NFC_I2C.c:26:6:translate	8	static
+../Core/Src/NFC_I2C.c:32:6:read	16	static
